@@ -6,6 +6,7 @@
 💡 Continuously learning, improving, and pushing boundaries in the tech world! 🚀  
 
 ---
+
 ## 🌟 **Languages & Frameworks**
 <div align="center">
     <img src="https://img.shields.io/badge/HTML5-FF6F61?style=for-the-badge&logo=html5&logoColor=white" alt="HTML5">
@@ -21,7 +22,9 @@
     <img src="https://img.shields.io/badge/Pascal-0095D5?style=for-the-badge&logo=delphi&logoColor=white" alt="Pascal (Delphi)">
     <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js">
 </div>
+
 ---
+
 ## ⚙️ **Dev Tools**
 <div align="center">
     <img src="https://img.shields.io/badge/VS%20Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white" alt="Visual Studio Code">
@@ -29,6 +32,7 @@
     <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux">
     <img src="https://img.shields.io/badge/Windows-0078D6?style=for-the-badge&logo=windows&logoColor=white" alt="Windows">
 </div>
+
 ---
 
 ## 🌐 **Connect with Me**
