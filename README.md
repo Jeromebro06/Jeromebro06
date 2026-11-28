@@ -21,6 +21,7 @@
     <img src="https://img.shields.io/badge/Laravel-FF2D20?style=for-the-badge&logo=laravel&logoColor=white" alt="Laravel">
     <img src="https://img.shields.io/badge/Pascal-0095D5?style=for-the-badge&logo=delphi&logoColor=white" alt="Pascal (Delphi)">
     <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js&logoColor=white" alt="Node.js">
+    <img src="https://img.shields.io/badge/next.js-000000?style=for-the-badge&logo=node.js&logoColor=white" alt="Next.js">
 </div>
 
 ---
